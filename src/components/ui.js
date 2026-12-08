@@ -46,11 +46,11 @@ export function Segmented({ label, options, value, onChange }) {
 }
 
 export const Loading = () => (
-  <View style={s.center}><ActivityIndicator size="large" color={colors.pine} /></View>
+  <View style={[s.center, { backgroundColor: colors.bg }]}><ActivityIndicator size="large" color={colors.pine} /></View>
 );
 
 export const ErrorView = ({ message, onRetry }) => (
-  <View style={s.center}>
+  <View style={[s.center, { backgroundColor: colors.bg }]}>
     <Text style={{ color: colors.danger, textAlign: 'center', marginBottom: 12 }}>{message}</Text>
     <Button title="Try again" onPress={onRetry} variant="ghost" />
   </View>

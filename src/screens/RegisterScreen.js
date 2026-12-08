@@ -35,7 +35,7 @@ export default function RegisterScreen({ navigation }) {
 
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: colors.bg }}>
-      <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : 'height'}>
+      <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
         <ScrollView contentContainerStyle={{ padding: 24, flexGrow: 1, justifyContent: 'center' }} keyboardShouldPersistTaps="handled">
           <Text style={{ fontSize: 30, fontWeight: '800', color: colors.pine, marginBottom: 24 }}>Create account</Text>
           <Field label="Username" value={values.username} onChangeText={set('username')} autoCapitalize="none" error={errors.username} />

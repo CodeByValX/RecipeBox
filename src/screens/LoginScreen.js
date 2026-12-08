@@ -30,7 +30,7 @@ export default function LoginScreen({ navigation }) {
 
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: colors.bg }}>
-      <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : 'height'}>
+      <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
         <ScrollView contentContainerStyle={{ padding: 24, flexGrow: 1, justifyContent: 'center' }} keyboardShouldPersistTaps="handled">
           <Text style={{ fontSize: 34, fontWeight: '800', color: colors.pine }}>RecipeBox</Text>
           <Text style={{ color: colors.muted, marginBottom: 28 }}>Your pocket cookbook. Log in to continue.</Text>

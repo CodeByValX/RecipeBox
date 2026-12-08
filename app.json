@@ -27,7 +27,8 @@
         "expo-image-picker",
         {
           "photosPermission": "Allow RecipeBox to access your photos to add recipe pictures.",
-          "cameraPermission": "Allow RecipeBox to use the camera to photograph your dishes."
+          "cameraPermission": "Allow RecipeBox to use the camera to photograph your dishes.",
+          "microphonePermission": false
         }
       ]
     ]
